@@ -45,6 +45,10 @@ website:
             text: H5P Timeline for Arthritis
             icon: bi-clock-history
             target: _blank
+          - href: h5p/Advent/Advent.html
+            text: Biostats Advent Calendar
+            icon: bi-gift
+            target: _blank
 
       - section: "In Vivo"
         icon: bi-heart-pulse
